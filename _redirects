@@ -1,0 +1,11 @@
+# WordPress redirects
+/wp-admin/* https://expansionvideos.com/wp-admin/:splat 301
+/wp-login.php https://expansionvideos.com/wp-login.php 301
+/wp-json/* https://expansionvideos.com/wp-json/:splat 301
+
+# Old URLs (from previous audit)
+/order/ /landing/ 301
+/process/ /services/ 301
+/our-services/ /services/ 301
+/customer-cabinet/ /contact/ 301
+/faqs/ /services/ 301
